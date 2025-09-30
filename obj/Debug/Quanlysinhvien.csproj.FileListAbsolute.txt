@@ -1,0 +1,9 @@
+D:\Quanlysinhvien\Quanlysinhvien\bin\Debug\Quanlysinhvien.exe.config
+D:\Quanlysinhvien\Quanlysinhvien\bin\Debug\Quanlysinhvien.exe
+D:\Quanlysinhvien\Quanlysinhvien\bin\Debug\Quanlysinhvien.pdb
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.csproj.AssemblyReference.cache
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.Properties.Resources.resources
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.csproj.GenerateResource.cache
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.csproj.CoreCompileInputs.cache
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.exe
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.pdb

@@ -16,5 +16,20 @@ namespace Quanlysinhvien.UI
         {
             InitializeComponent();
         }
+
+        private void loginToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void trangChủToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void nhậpĐiểmToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

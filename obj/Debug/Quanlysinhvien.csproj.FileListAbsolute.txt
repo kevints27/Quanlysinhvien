@@ -7,3 +7,5 @@ D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.csproj.GenerateResourc
 D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.csproj.CoreCompileInputs.cache
 D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.exe
 D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.pdb
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.UI.FormMain.resources
+D:\Quanlysinhvien\Quanlysinhvien\obj\Debug\Quanlysinhvien.UI.FormLogin.resources
